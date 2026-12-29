@@ -11,6 +11,8 @@
 
 # Caches (regenerated per run)
 .xai-cache/
+.xkit/
+.xkit-cache/
 .bankr-cache/
 .pending-notify/
 .pending-replicate/
