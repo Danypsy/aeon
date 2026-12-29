@@ -82,6 +82,7 @@ skills:
   create-skill: { enabled: false, schedule: "workflow_dispatch", var: "" } # one-shot skill creator — set var to a description prompt
 
   # --- X / social (5 PM UTC) ---
+  muse-xkit: { enabled: false, schedule: "workflow_dispatch", var: "" } # on-demand — var: xkit command + target (read/comments/scrape/search/trends/user/...)
   fetch-tweets: { enabled: false, schedule: "0 17 * * *" }
   refresh-x: { enabled: false, schedule: "0 17 * * *" }
   list-digest: { enabled: false, schedule: "0 17 * * *" }
